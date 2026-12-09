@@ -1,0 +1,10 @@
+# Capturas e dados gerados localmente
+Prints/
+Backups/
+*.lnk
+*.log
+
+# Arquivos temporários
+Thumbs.db
+Desktop.ini
+.DS_Store
